@@ -10,7 +10,7 @@ scopes the workspace approved, and shows its screens in sandboxed iframes.
 
 ## Official apps
 
-The official apps (Emailable, Kapso, Mapbox, Timely) are not hosted anywhere, and never on
+The official apps (Emailable, [fattureincloud](https://amabledata.com/docs/apps/fattureincloud), Kapso, Mapbox, Quizly, Timely) are not hosted anywhere, and never on
 AmableData's Cloudflare account. Their manifest has `base_url` `https://deployed-app.invalid` and
 a `deployment` block: on install, each CRM downloads the bundle (a release asset of the AmableData
 repository), checks it against `bundle_sha256` and deploys it into the installation's **own**
